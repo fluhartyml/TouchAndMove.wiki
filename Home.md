@@ -148,12 +148,11 @@ Every figure used above, plus a few extras, in one table.
 | 6 | <img src="images/iPad-06-pinch-rotate-blue.png" width="180"> | iPad. Pinched and rotated together. `Scale 3.54 · Angle 28°`. SimultaneousGesture in action. |
 | 7 | <img src="images/iPad-07-long-press-orange.png" width="180"> | iPad. Same transform, color toggled to orange after a 0.4-second hold. |
 | 8 | <img src="images/iPad-08-max-scale-rotation.png" width="180"> | iPad. `Scale 4.00 · Angle 56°` — scale clamped at the upper limit, cube nearly fills the canvas. |
-| 9 | <img src="images/iPhone-01-initial-with-notification.png" width="180"> | iPhone. Real-device launch with a Time Sensitive notification overlaid by iOS — the app underneath is unaffected. |
-| 10 | <img src="images/iPhone-02-initial-clean.png" width="180"> | iPhone. Clean initial state. The "Touch & Move" inline title is visible because iPhone uses inline navigation. |
-| 11 | <img src="images/iPhone-03-pinch-zoomed-blue.png" width="180"> | iPhone. Pinch only. `Scale 3.28 · Angle 27°`. Cube fills most of the screen. |
-| 12 | <img src="images/iPhone-04-drag-while-zoomed.png" width="180"> | iPhone. Drag *while* still pinched. `Offset -79, -40 · Scale 3.28`. Composed gestures run together. |
-| 13 | <img src="images/iPhone-05-long-press-orange.png" width="180"> | iPhone. Same transform, long-press flipped color to orange. |
-| 14 | <img src="images/iPhone-06-after-reset.png" width="180"> | iPhone. After Reset. Every value back to zero in one spring. |
+| 9 | <img src="images/iPhone-02-initial-clean.png" width="180"> | iPhone. Clean initial state. The "Touch & Move" inline title is visible because iPhone uses inline navigation. |
+| 10 | <img src="images/iPhone-03-pinch-zoomed-blue.png" width="180"> | iPhone. Pinch only. `Scale 3.28 · Angle 27°`. Cube fills most of the screen. |
+| 11 | <img src="images/iPhone-04-drag-while-zoomed.png" width="180"> | iPhone. Drag *while* still pinched. `Offset -79, -40 · Scale 3.28`. Composed gestures run together. |
+| 12 | <img src="images/iPhone-05-long-press-orange.png" width="180"> | iPhone. Same transform, long-press flipped color to orange. |
+| 13 | <img src="images/iPhone-06-after-reset.png" width="180"> | iPhone. After Reset. Every value back to zero in one spring. |
 
 ---
 

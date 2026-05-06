@@ -14,12 +14,12 @@ TouchAndMove is **Build-Along 09** of *Claude's X26 Swift 6 Bible*. Distribution
 
 ## Quick Start
 
-1. Open Terminal.
-2. Clone the repo:
-   ```sh
-   git clone https://github.com/fluhartyml/TouchAndMove.git
+1. Open **Xcode**. On the Welcome window, click **Clone Git Repository…** (or in any open Xcode session, **Source Control → Clone…** from the menu bar, or ⌃⇧⌘O).
+2. Paste this URL and click **Clone**:
    ```
-3. Open `TouchAndMove.xcodeproj` in Xcode 26 or later.
+   https://github.com/fluhartyml/TouchAndMove.git
+   ```
+3. Pick a folder to save the clone into. Xcode handles the clone *and* opens the project for you.
 4. Pick an iPhone or iPad as the run destination. The simulator works, but pinch and rotate feel right only on a real multi-touch surface.
 5. Press ⌘R.
 
